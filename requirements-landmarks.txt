@@ -1,0 +1,2 @@
+# Optional; may require a C++ toolchain and CMake.
+dlib>=19.24,<21
